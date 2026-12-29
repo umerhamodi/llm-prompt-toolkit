@@ -17,13 +17,13 @@ python3 src/toolkit.py
 python3 tests/test_toolkit.py
 ```
 
-## Live demo
+## Live app
 GitHub Pages (enable Settings → Pages → Deploy from branch → main / root): https://umerhamodi.github.io/llm-prompt-toolkit/
 
 ## Research references
 - https://report-ai.org/reports/dark-side-of-ai/ai-llm-agent-dark-side-risks/
 
-Demo/sample data only where labelled. MIT License.
+Working tool: real inputs, browser-local save/history, JSON/CSV export, file import. Backend code included for server deployment. MIT License.
 
 ## Published industry research
 - Anthropic: integration 46%, cost 43%, data 42% barriers
