@@ -1,26 +1,26 @@
-# LLM Prompt Toolkit
+# LLM Prompt Guard & Evaluator
 
-Prompt-engineering toolkit: versioned templates, structured-output validation, guardrails, and an offline evaluator for regression-testing prompts.
+![screenshot](assets/screenshot.svg)
 
-![Project screenshot](assets/screenshot.svg)
+## Industry problem
+Prompt injection is the top LLM risk and hallucinations make enterprise AI outputs untrustworthy without guardrails and evaluation.
+
+## Solution
+Guard layer that detects injection, redacts PII, enforces output schema and scores groundedness before any LLM answer reaches a user.
 
 ## Architecture
-Template registry → variable rendering → guardrail checks → provider-agnostic client interface → evaluator scoring (format, keywords, length). Works offline with a mock provider; plug in any LLM API.
+Injection detection + PII redaction + schema/groundedness evaluation + API + tester frontend.
 
 ## Run
 ```bash
-python3 -m src.demo
+python3 src/toolkit.py
+python3 tests/test_toolkit.py
 ```
 
-## Test
-```bash
-python3 -m unittest discover -s tests -v
-```
+## Live demo
+GitHub Pages (enable Settings → Pages → Deploy from branch → main / root): https://umerhamodi.github.io/llm-prompt-toolkit/
 
-## What this demonstrates
-- Production-style structure, validation and error handling
-- Automated tests with no paid service required for the demo
-- Clear configuration through environment variables where applicable
-- Honest scope: demo data is labelled and no fake customers or metrics are claimed
+## Research references
+- https://report-ai.org/reports/dark-side-of-ai/ai-llm-agent-dark-side-risks/
 
-Built by Muhammad Umer Mubarik.
+Demo/sample data only where labelled. MIT License.
